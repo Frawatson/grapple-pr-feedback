@@ -1,0 +1,51 @@
+name: Feature Request
+description: Suggest a new feature or improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We'd love to hear your ideas for making Grapple PR better.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: Describe the pain point or use case.
+      placeholder: When reviewing large PRs, I wish I could...
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: How would you like this to work?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - PR Review Quality
+        - Dashboard / UI
+        - GitHub Integration
+        - Configuration (.grapple.yml)
+        - Auto-Fix Engine
+        - Analytics / Intelligence
+        - API
+        - CLI / IDE Integration
+        - Platform Support (GitLab, Azure DevOps, Bitbucket)
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: How important is this to you?
+      options:
+        - Nice to have
+        - Important (affects my workflow)
+        - Critical (blocking adoption)
+    validations:
+      required: true

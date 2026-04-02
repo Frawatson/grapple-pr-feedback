@@ -1,0 +1,79 @@
+name: Bug Report
+description: Report a bug or unexpected behavior
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug! Please fill in as much detail as possible so we can reproduce and fix it.
+  - type: input
+    id: url
+    attributes:
+      label: Page URL
+      description: Which page were you on when this happened?
+      placeholder: e.g. /dashboard/repos or /dashboard/repos/abc123
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Which part of Grapple PR is affected?
+      options:
+        - Dashboard
+        - Onboarding
+        - PR Review (GitHub comments)
+        - Repository / Graph Build
+        - Settings
+        - Authentication / Login
+        - API
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug clearly. What did you expect vs what actually happened?
+      placeholder: |
+        Expected: After clicking "Rebuild Graph", the status should change to "Building"
+        Actual: Nothing happens, status stays "Ready"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: How can we reproduce this?
+      placeholder: |
+        1. Go to /dashboard/repos
+        2. Click on a repo
+        3. Click "Rebuild Graph"
+        4. Observe no status change
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Drag and drop screenshots here. These help us understand the issue much faster.
+    validations:
+      required: false
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - Blocker (can't use the product)
+        - Major (feature broken but workaround exists)
+        - Minor (cosmetic or edge case)
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser & OS
+      placeholder: e.g. Chrome 124 on macOS, Firefox on Windows 11
+    validations:
+      required: false

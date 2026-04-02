@@ -1,0 +1,27 @@
+name: General Feedback
+description: Share general feedback, questions, or suggestions
+title: "[Feedback]: "
+labels: ["feedback"]
+body:
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Your feedback
+      description: Tell us what's on your mind — what's working, what isn't, what could be better.
+    validations:
+      required: true
+  - type: input
+    id: role
+    attributes:
+      label: Your role
+      description: Helps us understand your perspective (optional).
+      placeholder: e.g. Senior Engineer, Tech Lead, CTO, Student
+    validations:
+      required: false
+  - type: input
+    id: team_size
+    attributes:
+      label: Team size
+      placeholder: e.g. 5, 50, 500+
+    validations:
+      required: false
